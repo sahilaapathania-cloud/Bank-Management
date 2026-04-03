@@ -1,0 +1,26 @@
+[
+    {
+        "name": "sahil",
+        "age": 23,
+        "email": "sahil@gmail.com",
+        "pin": 1245,
+        "accountNo.": "Z9CS!28",
+        "balance": 0
+    },
+    {
+        "name": "sahil",
+        "age": 23,
+        "email": "sahil@gmail.com",
+        "pin": 1234,
+        "accountNo.": "55eS@z6",
+        "balance": 4000
+    },
+    {
+        "name": "sahil",
+        "age": 23,
+        "email": "sahil@123",
+        "pin": 1234,
+        "accountNo.": "@c9G97B",
+        "balance": 0
+    }
+]
